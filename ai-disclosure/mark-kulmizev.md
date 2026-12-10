@@ -17,3 +17,5 @@ I only used AI to help familiarize myself with the tailwind syntax and how certa
 ## Sprint 4
 
 I used AI to help me find alternatives to the colors that failed the contrast check (the delete/cancel buttons when they are hovered). I also used it to help me write the portion of focus.js where the focus reverts to the edit button after a edit is saved. It pointed me to use pop() to get the item's id, which I then used to focus on the item's edit button.
+
+## Sprint 5
