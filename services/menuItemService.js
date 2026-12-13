@@ -15,11 +15,13 @@ const authorizeItem = (item, user) => {
   }
 };
 
-const validate = ({ name, diningHallId, section }) => {
-  if (!name || !name.trim()) throw fail(400, "Item name is required.");
+const isBlank = (value) => typeof value !== "string" || !value.trim();
+
+const validate = ({ name, diningHallId, section } = {}) => {
+  if (isBlank(name)) throw fail(400, "Item name is required.");
   if (![1, 2, 3, 4].includes(Number(diningHallId)))
     throw fail(400, "Please choose a valid dining hall.");
-  if (!section || !section.trim()) throw fail(400, "Section is required.");
+  if (isBlank(section)) throw fail(400, "Section is required.");
 };
 
 const validateObjectId = (id) => {

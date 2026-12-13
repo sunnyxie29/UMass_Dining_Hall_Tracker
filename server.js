@@ -57,7 +57,13 @@ app.get("/halls", (req, res) => {
 });
 
 app.use("/", authRoutes);
+
 app.use("/menu-items", menuItemRoutes);
+
+app.use((req, res) => {
+  res.status(404).render("not-found");
+});
+
 app.use(errorHandler);
 
 const startServer = async () => {
