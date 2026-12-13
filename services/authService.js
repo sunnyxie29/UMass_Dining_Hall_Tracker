@@ -9,13 +9,15 @@ const LOGIN_ERROR = "Incorrect email or password.";
 
 const fail = (status, message) => Object.assign(new Error(message), { status });
 
-const normalizeEmail = (email) => (email || "").trim().toLowerCase();
+const asString = (value) => (typeof value === "string" ? value : "");
+
+const normalizeEmail = (email) => asString(email).trim().toLowerCase();
 
 const validate = ({ email, password }) => {
-  if (!email || !email.trim()) throw fail(400, "Email is required.");
+  if (!asString(email).trim()) throw fail(400, "Email is required.");
   if (!/^\S+@\S+\.\S+$/.test(email.trim()))
     throw fail(400, "Please enter a valid email address.");
-  if (!password || password.length < MIN_PASSWORD_LENGTH)
+  if (asString(password).length < MIN_PASSWORD_LENGTH)
     throw fail(400, "Password must be at least 8 characters.");
 };
 
@@ -42,7 +44,7 @@ export const login = async (input) => {
   const user = await repository.findByEmail(normalizeEmail(input.email));
   if (!user) throw fail(401, LOGIN_ERROR);
 
-  const matches = await bcrypt.compare(input.password || "", user.passwordHash);
+  const matches = await bcrypt.compare(asString(input.password), user.passwordHash);
   if (!matches) throw fail(401, LOGIN_ERROR);
 
   return toUserDto(user);
