@@ -10,7 +10,7 @@ import connectDB from "./config/database.js";
 import { ensureAdmin } from "./services/authService.js";
 
 const app = express();
-const PORT = 3000;
+const PORT = process.env.PORT || 3000;
 const SESSION_SECRET = process.env.SESSION_SECRET || randomUUID();
 const { ADMIN_EMAIL, ADMIN_PASSWORD } = process.env;
 
