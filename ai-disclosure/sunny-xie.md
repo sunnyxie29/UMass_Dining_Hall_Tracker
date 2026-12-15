@@ -17,3 +17,6 @@ AI helped me setting up the mongoDB, and found a bug for why my deletion doesn't
 ## Sprint 4:
 
 Used AI to investigate why several tests failed. and it turns out to be i forgot to add await before findbyid.
+
+## Sprint 5:
+used ai to find if there is anything on readme thats not clear enough and ask it to give advice about how we can better organize it.
