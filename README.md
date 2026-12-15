@@ -174,4 +174,3 @@ Main test files:
 ## Project documentation
 
 - [Course sprint history and design decisions](./docs/course-sprint-history.md)
-- [AI use disclosures](./docs/ai-disclosure/)
