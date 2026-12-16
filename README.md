@@ -175,5 +175,5 @@ Main test files:
 
 ## Project documentation
 
-- [Course sprint history and design decisions](./docs/course-sprint-history.md)
+- [Course sprint history and design decisions](./docs/sprintLog.md)
 - [AI Disclosures](./ai-disclosure)
