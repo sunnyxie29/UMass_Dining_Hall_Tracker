@@ -154,26 +154,23 @@ Main test files:
 
 ## Project Structure
 
-```text
 .
-├── config/          # MongoDB connection
-├── controllers/     # Authentication and menu-item request handlers
-├── dtos/            # Data transfer objects and dining hall definitions
-├── middleware/      # Session attachment, login guard, and error handling
-├── models/          # Mongoose User and MenuItem schemas
-├── public/          # Static assets and browser-side scripts
-├── repositories/    # MongoDB data access
-├── routes/          # Authentication and menu-item routes
-├── services/        # Authentication, validation, and authorization rules
-├── systemDiagrams/  # System architecture diagrams
-├── tests/           # Jest unit tests
-├── views/           # EJS pages and HTMX partials
-├── sessions.js      # In-memory session store
-├── server.js        # Express application and startup
+├── config/ # MongoDB connection
+├── controllers/ # Authentication and menu-item request handlers
+├── dtos/ # Data transfer objects and dining hall definitions
+├── middleware/ # Session attachment, login guard, and error handling
+├── models/ # Mongoose User and MenuItem schemas
+├── public/ # Static assets and browser-side scripts
+├── repositories/ # MongoDB data access
+├── routes/ # Authentication and menu-item routes
+├── services/ # Authentication, validation, and authorization rules
+├── systemDiagrams/ # System architecture diagrams
+├── tests/ # Jest unit tests
+├── views/ # EJS pages and HTMX partials
+├── sessions.js # In-memory session store
+├── server.js # Express application and startup
 └── package.json
-```
 
 ## Project documentation
 
 - [Course sprint history and design decisions](./docs/course-sprint-history.md)
-- [AI Disclosures](./ai-disclosure)
