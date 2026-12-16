@@ -56,7 +56,7 @@ Expected response:
 
 #### System Diagram
 
-![System Diagram Image](./systemDiagrams/sprint4-fixed.png)
+![System Diagram Image](../systemDiagrams/sprint4-fixed.png)
 
 #### Design Decisions
 
@@ -128,7 +128,7 @@ How to see it:
 
 #### System Diagram
 
-![System Diagram Image](./systemDiagrams/sprint3-fixed.png)
+![System Diagram Image](../systemDiagrams/sprint3-fixed.png)
 
 #### Design Decisions:
 
@@ -180,7 +180,7 @@ All errors are returned as JSON in the form `{ "error": "message" }`, and the pa
 
 ##### System Diagram
 
-![System Diagram Image](./systemDiagrams/sprint2.png)
+![System Diagram Image](../systemDiagrams/sprint2.png)
 
 ##### Design Decisions
 
